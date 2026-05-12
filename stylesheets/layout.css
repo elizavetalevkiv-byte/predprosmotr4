@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    font-family: 'HelveticaLight';
+}
+.menu-bar {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1vw 0;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+}
+
+.menu-link {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5vw;
+    padding: 0.5vw 1vw;
+}
+
+.menu-link:hover {
+    color: #FCD330;
+    transition: 0.3s ease-in;
+}
+.active{
+    color: #FD5DC3;
+}
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #1480FB;
+    height: 50vh; 
+}
